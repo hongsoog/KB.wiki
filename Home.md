@@ -3,7 +3,22 @@ Welcome to the KB wiki!
 # wiki maps
 
 
+
+***
+
 # Test Section
+
+References:
+* [Getting started with writing and formatting on GitHub](https://docs.github.com/en/github/writing-on-github/getting-started-with-writing-and-formatting-on-github)  
+* [GFM: GitHub Flavored Markdown Spec](https://github.github.com/gfm/)
+ * [Organizing information with tables](https://docs.github.com/en/github/writing-on-github/organizing-information-with-tables)  
+ * [Creating and highlighting code blocks](https://docs.github.com/en/github/writing-on-github/creating-and-highlighting-code-blocks)  
+ * [Autolinked references and URLs](https://docs.github.com/en/github/writing-on-github/autolinked-references-and-urls)
+
+
+### how to add math in github wiki
+* source: https://stackoverflow.com/questions/22236977/latex-math-in-github-wikis
+
 
 The ratio of the momentum to the velocity is
 the relativistic mass, m.
